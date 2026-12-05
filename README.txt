@@ -1,5 +1,3 @@
-MEINE REISEN 2.0
-ZIP entpacken, Dateien in ein neues GitHub-Repository hochladen, Settings > Pages > Deploy from a branch > main / root. HTTPS-Seite in Chrome öffnen und App installieren.
-Auf beiden Geräten dieselbe App installieren. Auf dem Hauptgerät Reisen speichern und JSON-Sicherungen exportieren. Für das zweite Gerät verschlüsselte Familienkopie mit Passwort erstellen, Datei separat übertragen, dort Passwort eingeben und importieren. Weitere Familienkopien können erneut importiert werden.
-Karte: Ortsnamen werden bei Kartenaufruf an Nominatim übermittelt; OpenStreetMap/Leaflet benötigen Internet. Linien sind schematisch.
-IndexedDB speichert lokal; vorheriger Stand intern gespeichert. JSON-Export bleibt wichtig, da Browserdaten gelöscht werden können. Familienansicht ist ein Bedienungsschutz, keine serverseitige Zugriffskontrolle.
+MEINE REISEN 2.1 – UPDATE
+ZIP entpacken. Im bestehenden GitHub-Repository meine-reisen die enthaltenen Dateien hochladen und ersetzen (Commit changes). Keine neue App installieren. Nach GitHub Pages Deployment App vollständig schließen und erneut öffnen, ggf. zweimal. Vorher JSON-Sicherung empfohlen. Testreise kann in der App gelöscht werden.
+Auswahllisten erlauben freie Eingaben. Eigene Fotos werden lokal gespeichert und in Sicherungen übernommen. Ohne Foto erscheint ein farbiges Reisemotiv, kein echtes automatisch geladenes Zielfoto. Karte benötigt Internet. IndexedDB und Sicherungsformat bleiben erhalten.
